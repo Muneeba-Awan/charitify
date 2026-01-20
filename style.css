@@ -1,0 +1,300 @@
+.navbar1{
+    background-color:#f8b864 !important ;
+}
+.color{
+    color:#f8b864 ;
+}
+.btn1{
+    background-color: #f8b864 !important;
+    border: none ;
+    color: white ; 
+    line-height: 45px !important;
+    display: inline-block;
+    padding: 0 25px;
+    border-radius: 3px;
+    font-size: 15px;
+    font-weight: 500;
+}
+@media (min-width: 992px) {
+    .navbar .nav-item.dropdown:hover .dropdown-menu {
+        display: block;
+        margin-top: 0; 
+  
+    }
+}
+a:hover{
+    color: #f8b864  !important;
+}
+.dropdown-toggle::after {
+    display: none !important;
+}
+.one{
+    background-color: #f8b864 !important;
+}
+.header1{
+position: relative;
+}
+.info-section {
+            margin-top: -60px; 
+            position: relative;
+            z-index: 10;
+        }
+
+        .border-right-custom {
+            border-right: 1px solid #eeeeee;
+        }
+
+    
+        .btn-link-custom {
+            color: #f39c12;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 13px;
+            text-transform: uppercase;
+        }
+
+        .section-title {
+            font-weight: 700 !important;
+            margin-bottom: 40px !important;
+            text-align: center;
+            padding-bottom:;
+        }
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #f39c12;
+            margin: 10px auto;
+        }
+
+      
+        .card-img-custom {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .progress-bar-custom {
+            background-color: #f39c12 !important;
+        }
+        .card {
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 0;
+        }
+        .donate-btn {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background-color: #f1b45d;
+            color: white;
+            border: none;
+            padding: 5px 15px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .percentage-badge {
+            position: absolute;
+            bottom: -20px;
+            left: 50px;
+            background-color: #f1b45d;
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+            border: 3px solid white;
+            z-index: 10;
+        }
+        .card-img-wrapper {
+            position: relative;
+        }
+        .card-title {
+            font-weight: 700;
+            font-size: 1.25rem;
+            margin-top: 15px;
+        }
+        .progress-info {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        .read-more {
+            color: #999;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .orange-text { color: #f1b45d; }
+        
+
+
+
+.bg-shape-left {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 45%;
+      height: 100%;
+      background: #fff2e0;
+      border-bottom-right-radius: 300px;
+      z-index: -1;
+    }
+
+    .bg-shape-right {
+      position: absolute;
+      bottom: -100px;
+      right: -150px;
+      width: 500px;
+      height: 500px;
+      background: #fff2e0;
+      border-radius: 50%;
+      z-index: -1;
+    }
+
+    .profile-card {
+      border: 2px dashed #e0e0e0;
+      padding: 40px 30px;
+      text-align: center;
+      background: #fff;
+    }
+
+    .profile-card img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 20px;
+    }
+
+    .signature {
+   
+      margin-bottom: 60px !important;
+    }
+
+    .content-img {
+      border-radius: 6px;
+      margin-bottom: 20px;
+    }
+
+    .read-more-btn {
+      background: #ffb65e;
+      border: none;
+      padding: 10px 20px;
+      color: #fff;
+      border-radius: 6px;
+    }
+
+    .read-more-btn:hover {
+      background: #f1a84f;
+    }
+
+
+
+body {
+  overflow-x: hidden;
+}
+
+.campaign-bg {
+  background:
+    linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url('featured-bg.jpg')
+    center / cover no-repeat;
+  overflow: hidden;
+}
+
+
+.play-btn {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 60px;
+  height: 60px;
+  background: rgba(0,0,0,.6);
+  border-radius: 50%;
+}
+
+.play-btn::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-40%, -50%);
+  border-left: 14px solid #fff;
+  border-top: 9px solid transparent;
+  border-bottom: 9px solid transparent;
+}
+
+.progress-badge {
+  position: absolute;
+  top: -16px;
+  left: 35%;
+  background: #ffc107;
+  color: #000;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+.volunteer-section {
+position: relative;
+overflow: hidden; 
+background-color: #f9f9f9; 
+    }
+
+  .shape-blob-right {
+ position: absolute;
+width: 600px;
+height: 600px;
+background-color: #fdf0dd; 
+border-radius: 50%;
+bottom: -150px;
+right: -150px;
+z-index: 1;
+    }
+
+.shape-blob-left {
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    background-color: #fdf0dd;
+    border-radius: 50%;
+     top: -100px;
+    left: -150px;
+       z-index: 1;
+    opacity: 0.7;
+    }
+    .orange-line {
+        width: 50px;
+        height: 3px;
+        background-color: #f1b45d;
+        margin: 15px auto;
+    }
+
+    .btn-orange { 
+        background-color: #f1b45d; 
+        color: white; 
+        border: none; 
+        border-radius: 5px;
+        font-weight: 600;
+    }
+
+    .btn-orange:hover {
+        background-color: #e0a34d;
+        color: white;
+    }
+    .check-list { 
+    list-style: none; padding-left: 0; 
+}
+    .check-list li {
+         margin-bottom: 12px; font-size: 15px; display: flex; align-items: center;
+         }
+    .check-list i {
+         color: #f1b45d; margin-right: 12px; font-size: 14px;
+        }
